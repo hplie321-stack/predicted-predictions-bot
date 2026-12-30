@@ -10,9 +10,9 @@ import { fileURLToPath } from 'node:url';
 
 const CONFIG = {
   slug: 'predicted-predictions-week-01', assetClass: 'prediction',
-  symbols: ["Polymarket liquid binaries"],
+  symbols: ["WILL_BITCOIN_DIP_TO_47PT5K_IN_DECEMBER_2_FA89FA16_YES.POLYMARKET", "US_X_CUBA_EFFECTIVE_CEASEFIRE_CONTINUES_60682D74_YES.POLYMARKET"],
   totalCapFrac: 0.03, singleCapFrac: 0.01,
-  probeSymbol: 'liquid binary $50', probeNotional: '100.00',
+  probeSymbol: 'WILL_BITCOIN_DIP_TO_47PT5K_IN_DECEMBER_2_FA89FA16_YES.POLYMARKET', probeNotional: '50.00',
   trancheGapMs: 65_000,
   apiUrl: (process.env.PREDICTED_API_URL || 'https://api.predicted.gg').replace(/\/+$/, ''),
 };
